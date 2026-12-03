@@ -2,13 +2,13 @@
 
 Official Windows installers for TextTransform.
 
-## Latest version: 1.0.19
+## Latest version 1.0.26
 
 [Download TextTransform for Windows](https://github.com/Doma-Sapiens/texttransform-releases/releases/latest/download/TextTransformSetup.exe)
 
-[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.19)
+[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.26)
 
-Version 1.0.19 opens the result preview when TextTransform is hidden in the system tray. The desktop diagnostic log shows which Pro mode handled the text.
+Version 1.0.26 fixes text selection in numbered lists and next to links and mentions in Slack. Replacing text beside a link or mention preserves it. TextTransform also recognizes successful multi-paragraph replacements in Telegram and skips the paste when an AI command returns the original text unchanged.
 
 Known issue. The first attempt to capture selected text can fail with InputSourceUnavailable. The installed cold-start failure is documented in the 1.0.17 release validation report.
 
