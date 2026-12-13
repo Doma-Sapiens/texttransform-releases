@@ -24,4 +24,6 @@ Installers are unsigned while the app is in early release, so Windows or Chrome 
 
 The optional prerelease adds local meeting recording, audio and video import, and a searchable transcript library. Call recording requires Windows 11. Download and install the prerelease manually.
 
-[Meetings beta 1.0.28-beta.1](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.28-beta.1)
+[Meetings beta 1.0.28-beta.2](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.28-beta.2)
+
+Beta 2 improves mute handling, microphone switching and short replies. Call detection and mute support depend on the meeting app. Stop recording before a private conversation. In a browser, sound from other tabs may be included.
