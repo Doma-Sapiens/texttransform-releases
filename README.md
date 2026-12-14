@@ -2,13 +2,15 @@
 
 Official Windows installers for TextTransform.
 
-## Latest version 1.0.29
+## Latest version 1.0.30
 
 [Download TextTransform for Windows](https://github.com/Doma-Sapiens/texttransform-releases/releases/latest/download/TextTransformSetup.exe)
 
-[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.29)
+[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.30)
 
-Version 1.0.29 includes the free Meetings tab (beta) in the standard Windows app. Use it to import audio or video, record calls and search saved transcripts. Install the local transcriber from the Meetings tab before recording or importing. Recording calls requires Windows 11.
+Version 1.0.30 fixes an intermittent failure when starting meeting audio capture on Windows. The fix applies to automatic and manual recording.
+
+The standard Windows app includes the free Meetings tab (beta). Use it to import audio or video, record calls and search saved transcripts. Install the local transcriber from the Meetings tab before recording or importing. Recording calls requires Windows 11.
 
 Call detection and microphone mute depend on the meeting app and Windows. Stop recording for private conversations. Browser recordings can include sound from other tabs. Check speaker labels and short replies against the audio when accuracy matters.
 
