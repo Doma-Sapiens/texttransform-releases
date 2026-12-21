@@ -2,15 +2,15 @@
 
 Official Windows installers for TextTransform.
 
-## Latest version 1.0.31
+## Latest version 1.0.32
 
 [Download TextTransform for Windows](https://github.com/Doma-Sapiens/texttransform-releases/releases/latest/download/TextTransformSetup.exe)
 
-[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.31)
+[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.32)
 
-Version 1.0.31 removes the warning and recovery banner when Windows sends a dictated passage but the editor cannot confirm the full text. If any text is missing, choose "Open result" from the TextTransform tray menu before exiting the app.
+In Meetings, turn on automatic recording to choose when to transcribe calls. "Always" keeps the previous behavior. "Never" saves the recording without starting transcription. "Ask after each meeting" shows a notification with "Transcribe" and "Not now" after recording ends.
 
-Meetings now recognizes Zoom calls when Amanu is running, handles more Zoom mute controls and stops recording when the call ends even if Zoom stays open. Separate indicators show microphone and call audio activity.
+Closing the notification keeps the recording. You can play it or start transcription later in Meetings. Audio stays on your computer until transcription succeeds, even if you chose to keep only the text afterward. Manual recordings and file imports still start transcription automatically.
 
 The standard Windows app includes the free Meetings tab (beta). Use it to import audio or video, record calls and search saved transcripts. Install the local transcriber from the Meetings tab before recording or importing. Recording calls requires Windows 11.
 
