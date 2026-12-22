@@ -2,13 +2,17 @@
 
 Official Windows installers for TextTransform.
 
-## Latest version 1.0.33
+## Latest version 1.0.34
 
 [Download TextTransform for Windows](https://github.com/Doma-Sapiens/texttransform-releases/releases/latest/download/TextTransformSetup.exe)
 
-[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.33)
+[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.34)
 
-Version 1.0.33 checks the Zoom microphone controls faster. If TextTransform cannot confirm that your microphone is on, it pauses the microphone track while continuing to record other participants. After seven seconds, it warns you once per meeting. Show the Zoom toolbar and check your microphone to resume recording.
+Version 1.0.34 saves your microphone and the other participants together in one MP3 or FLAC as soon as a meeting recording ends. Choose "Open folder" to select the file in Explorer. For older recordings, TextTransform creates the file on first use if the audio tracks are still available. If you turn off "Keep audio", the file is removed after successful transcription.
+
+Automatic recordings of Kontur.Talk stop after five minutes without sound on either track or signs of an active call. This timeout does not apply to manual recordings. When Windows sleeps, the current recording ends at the last sample before sleep.
+
+TextTransform checks the Zoom microphone controls faster. If TextTransform cannot confirm that your microphone is on, it pauses the microphone track while continuing to record other participants. After seven seconds, it warns you once per meeting. Show the Zoom toolbar and check your microphone to resume recording.
 
 The Meetings list now flags recordings with a prolonged interruption or no detected microphone audio. This applies to new Zoom recordings.
 
