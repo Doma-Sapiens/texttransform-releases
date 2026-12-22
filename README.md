@@ -2,11 +2,15 @@
 
 Official Windows installers for TextTransform.
 
-## Latest version 1.0.32
+## Latest version 1.0.33
 
 [Download TextTransform for Windows](https://github.com/Doma-Sapiens/texttransform-releases/releases/latest/download/TextTransformSetup.exe)
 
-[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.32)
+[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.33)
+
+Version 1.0.33 checks the Zoom microphone controls faster. If TextTransform cannot confirm that your microphone is on, it pauses the microphone track while continuing to record other participants. After seven seconds, it warns you once per meeting. Show the Zoom toolbar and check your microphone to resume recording.
+
+The Meetings list now flags recordings with a prolonged interruption or no detected microphone audio. This applies to new Zoom recordings.
 
 In Meetings, turn on automatic recording to choose when to transcribe calls. "Always" keeps the previous behavior. "Never" saves the recording without starting transcription. "Ask after each meeting" shows a notification with "Transcribe" and "Not now" after recording ends.
 
