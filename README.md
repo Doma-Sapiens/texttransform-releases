@@ -2,11 +2,15 @@
 
 Official Windows installers for TextTransform.
 
-## Latest version 1.0.34
+## Latest version 1.0.35
 
 [Download TextTransform for Windows](https://github.com/Doma-Sapiens/texttransform-releases/releases/latest/download/TextTransformSetup.exe)
 
-[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.34)
+[Release notes and SHA-256 checksums](https://github.com/Doma-Sapiens/texttransform-releases/releases/tag/v1.0.35)
+
+In the Zoom desktop app for Windows, select part or all of a draft in the meeting chat and use your usual TextTransform shortcut. In replacement mode, TextTransform updates the selection in place and leaves the message unsent. This fix covers the built-in meeting chat with the Russian or English Zoom interface.
+
+TextTransform uses Ctrl+C to read the selection and checks the draft and selection again before pasting. Windows clipboard history may retain a copy. If you copy something else during processing, TextTransform cancels the replacement and preserves the new clipboard content.
 
 Version 1.0.34 saves your microphone and the other participants together in one MP3 or FLAC as soon as a meeting recording ends. Choose "Open folder" to select the file in Explorer. For older recordings, TextTransform creates the file on first use if the audio tracks are still available. If you turn off "Keep audio", the file is removed after successful transcription.
 
